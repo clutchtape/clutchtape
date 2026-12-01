@@ -2,8 +2,8 @@
 
 Halo Infinite stats for players and squads, with games linked to the right spot in each player's Twitch VOD.
 
-[clutchtape.com](https://clutchtape.com) is a demo. The code is public so people can see how it works and build their
-own sites on Halo data. The code is available under the [MIT License](LICENSE).
+The hosted ClutchTape demo has been retired. You can [run your own copy](#run-it) with Docker and an Xbox account.
+ClutchTape is available under the [MIT License](LICENSE).
 
 ## How it works
 
